@@ -1,0 +1,16 @@
+E-01:Invalid token
+E-02:Property does not exist
+E-03:Price must be > 0
+E-04:Property already funded
+E-05:Already sold
+E-06:Already sold
+E-07:Property not active
+E-08:Property already sold
+E-09:Already invested in this property
+E-10:Below min contribution
+E-11:Above max contribution
+E-12:Property fully funded
+E-13:No investment
+E-14:Already withdrawn
+E-15:Insufficient contract balance
+E-16:Amount must be > 0
